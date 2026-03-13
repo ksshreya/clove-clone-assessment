@@ -1,0 +1,620 @@
+body {
+    font-family: 'Figtree', sans-serif;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 5%;
+    position: sticky;
+    top: 0;
+    background-color: #FFFAF5;
+    z-index: 100;
+}
+
+.logo-name {
+    color: #E9811F;
+    font-size: 1.8rem;
+    font-weight: bold;
+    display: block;
+}
+
+.logo-smile {
+    color: #462512;
+}
+
+.logo-sub {
+    color: #462512;
+    font-size: 0.6rem;
+    letter-spacing: 0.3rem;
+    display: block;
+}
+
+.nav-left a {
+    text-decoration: none;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+button {
+    border-radius: 50px;
+    border: 1px solid transparent;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    line-height: 100%;
+    align-items: center;
+    background-color: #F58420;
+    color: #fff;
+}
+
+.booking {
+    background-color: #F8943F;
+    border-color: #DE6F0D;
+}
+
+.contact {
+    background-color: #fff;
+    border-color: #462512;
+    color: #1a1a1a;
+}
+
+/* ========================
+   HERO
+   ======================== */
+.hero {
+    display: flex;
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero-left {
+    flex: 2;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    overflow: hidden;
+    background-image: url('public/clinic.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.75);
+    align-self: center;
+    margin-bottom: 20px;
+    width: 80%;
+}
+
+.hero-left img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 100%;
+    z-index: 3;
+}
+
+.hero-right {
+    flex: 1;
+    padding: 24px 40px;
+    overflow-y: auto;
+    background-color: #FFF9F4;
+}
+
+.hero-right input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #FFE0C4;
+    border-radius: 24px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+}
+
+#consent-checkbox {
+    border: 1px solid #FFE0C4;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+}
+
+.consent a {
+    color: #303030;
+}
+
+.captcha {
+    display: flex;
+    border: 1px solid #FFE0C4;
+    border-radius: 24px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.captcha-code {
+    background-color: #462512;
+    color: #fff;
+    padding: 17px 16px;
+    border-top-right-radius: 24px;
+    border-bottom-right-radius: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.captcha input {
+    flex: 1;
+    margin-bottom: 0;
+    border-top-left-radius: 24px;
+    border-bottom-left-radius: 24px;
+    padding: 17px 16px;
+    border: none;
+    outline: none;
+}
+
+button[type="submit"] {
+    width: 100%;
+    color: #fff;
+    border-radius: 24px;
+    padding: 14px 16px;
+}
+
+/* ========================
+   TREATMENT
+   ======================== */
+.treatment {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.treatment-cards {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    border: 1px solid #FFE0C4;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 332px;
+}
+
+.image-left {
+    height: 100%;
+    flex-shrink: 0;
+    width: 45%;
+}
+
+.image-left img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.treatment-desc {
+    display: flex;
+    padding: 12px 20px 20px 20px;
+    text-align: left;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.starting-price {
+    color: #F8943F;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.treatment-desc button {
+    width: fit-content;
+}
+
+.treatment-desc h3 {
+    margin-top: 0;
+    margin-bottom: 2px;
+}
+
+.treatment-desc h4 {
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.treatment-desc .starting-price {
+    margin-top: 8px;
+}
+
+.treatment-desc ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* ========================
+   WHY
+   ======================== */
+.why {
+    padding: 60px 5%;
+}
+
+.why h2,
+.why p,
+.what h2,
+.what p {
+    text-align: center;
+}
+
+.why-content {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: center;
+}
+
+.why-cards {
+    flex: 2;
+}
+
+.why-image {
+    flex: 1;
+    max-width: 400px;
+}
+
+.why-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.accordion-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #FFE0C4;
+    cursor: pointer;
+}
+
+.accordion-item>p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+    flex: 1;
+    padding-right: 12px;
+}
+
+.accordion-item>button {
+    background: none;
+    color: #EA7D28;
+    width: 28px;
+    height: 28px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    padding: 0;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.accordion-body {
+    display: none;
+    width: 100%;
+    font-size: 0.9rem;
+    color: #666;
+    padding: 8px 0;
+}
+
+/* ========================
+   WHAT (PATIENTS)
+   ======================== */
+.what {
+    padding: 60px 5%;
+}
+
+.patients-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.patient-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.patient-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.patient-name {
+    font-weight: 600;
+}
+
+.patient-treatment {
+    color: #F58420;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.patient-city {
+    font-size: 0.85rem;
+    color: #777777;
+    margin-top: 2px;
+}
+
+/* ========================
+   FAQ
+   ======================== */
+.faq {
+    padding: 60px 5%;
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 40px;
+    margin-top: 40px;
+}
+
+/* ========================
+   FOOTER
+   ======================== */
+footer {
+    background-color: #462512;
+    color: #fff;
+    padding: 40px 5%;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.footer-sub,
+.footer-smile {
+    color: #fff;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #fff;
+    margin-left: 16px;
+}
+
+/* ================================================
+   MOBILE STYLES  (max-width: 768px)
+   ================================================ */
+@media (max-width: 768px) {
+
+    /* --- Navbar --- */
+    .booking {
+        display: none;
+    }
+
+    /* --- Hero --- */
+    .hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .hero-left {
+        height: 380px;
+        background-position: left center;
+    }
+
+    .hero-left img {
+        height: 100%;
+        width: auto;
+        right: 0;
+        bottom: 0;
+        object-fit: contain;
+        object-position: bottom right;
+    }
+
+    .hero-text {
+        width: calc(55% - 20px);
+        margin: 0 0 20px 20px;
+        border-radius: 12px;
+        align-self: flex-end;
+    }
+
+    .hero-text h1 {
+        font-size: 1.3rem;
+        margin-top: 0;
+    }
+
+    .hero-right {
+        padding: 24px 20px;
+    }
+
+    /* --- Treatment: horizontal scroll, peek at next card --- */
+    .treatment {
+        padding: 40px 0;
+    }
+
+    .treatment>h2,
+    .treatment>p {
+        padding: 0 5%;
+    }
+
+    .treatment-cards {
+        flex-direction: row;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+        padding: 0 5% 16px;
+        margin-top: 24px;
+        align-items: stretch;
+    }
+
+    .treatment-cards::-webkit-scrollbar {
+        display: none;
+    }
+
+    .card {
+        flex-direction: column;
+        height: auto;
+        min-width: 80vw;
+        flex-shrink: 0;
+        scroll-snap-align: start;
+    }
+
+    .image-left {
+        width: 100%;
+        height: 220px;
+        flex-shrink: 0;
+    }
+
+    .image-left img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .treatment-desc {
+        padding: 16px;
+    }
+
+    .treatment-desc button {
+        width: 100%;
+        text-align: center;
+        margin-top: 8px;
+    }
+
+    /* --- Why: image on top, accordion below --- */
+    .why {
+        padding: 40px 5%;
+    }
+
+    .why-content {
+        flex-direction: column;
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    .why-image {
+        width: 100%;
+        max-width: 100%;
+        order: 1;
+    }
+
+    .why-cards {
+        width: 100%;
+        order: 2;
+    }
+
+    .why-image img {
+        height: 500px;
+        object-fit: cover;
+        width: 100%;
+        border-radius: 16px;
+    }
+
+    /* --- Patients: horizontal scroll, ~1.5 cards visible --- */
+    .what {
+        padding: 40px 0;
+    }
+
+    .what>h2,
+    .what>p {
+        padding: 0 5%;
+    }
+
+    .patients-grid {
+        grid-template-columns: repeat(5, 60vw);
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+        gap: 12px;
+        padding: 0 5% 12px;
+        margin-top: 24px;
+    }
+
+    .patients-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .patient-card {
+        scroll-snap-align: start;
+    }
+
+    .patient-card img {
+        height: 500px;
+        width: 100%;
+    }
+
+    /* --- FAQ: single column --- */
+    .faq {
+        padding: 40px 5%;
+    }
+
+    .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    /* --- Footer --- */
+    .footer-top {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .footer-links a {
+        margin-left: 0;
+    }
+
+    .footer-bottom {
+        font-size: 0.75rem;
+    }
+}
